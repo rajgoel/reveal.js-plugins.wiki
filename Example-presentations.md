@@ -1,5 +1,3 @@
-# Example presentations
-
 This page provides a list of example presentations using one of the featured plugins. Feel free to edit this page and add your own presentations below the demos.
 
 ## anything.js
